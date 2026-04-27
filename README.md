@@ -1,29 +1,29 @@
 # Traffic-aware-Hierarchical-Federated-Learning-for-IoT-networks
-Major project- Group 13 CSE
-# 🚀 Traffic-Aware Hierarchical Federated Learning for IoT Intrusion Detection
+Major project- Group 13 CSE-1- Aadya Kumar, Amishi Kumar, Ishita Yadav
+# Traffic-Aware Hierarchical Federated Learning for IoT Intrusion Detection
 
 📄 *Based on our journal work: “Traffic-Aware Hierarchical Federated Learning for Intrusion Detection in IoT Networks”*
 
 ---
 
-## 📌 Overview
+## Overview
 
 The rapid growth of IoT systems has introduced serious security challenges, making traditional centralized Intrusion Detection Systems (IDS) inefficient due to:
 
-- ❌ Privacy risks (raw data sharing)  
-- ❌ High communication overhead  
-- ❌ Poor scalability in distributed environments  
+- Privacy risks (raw data sharing)  
+- High communication overhead  
+- Poor scalability in distributed environments  
 
 This project implements a **Traffic-Aware Hierarchical Federated Learning (TA-HFL)** framework that enables:
 
-- ✅ Privacy-preserving distributed learning  
-- ✅ Efficient handling of non-IID data  
-- ✅ Scalable multi-level model aggregation  
-- ✅ Behavior-aware collaboration between IoT devices  
+- Privacy-preserving distributed learning  
+- Efficient handling of non-IID data  
+- Scalable multi-level model aggregation  
+- Behavior-aware collaboration between IoT devices  
 
 ---
 
-## 🧠 Core Idea
+## Core Idea
 
 Instead of training a single global model directly, the system:
 
@@ -33,16 +33,16 @@ Instead of training a single global model directly, the system:
 
 ---
 
-## ⚙️ Methodology
+## Methodology
 
-### 🔹 1. Local Data Processing
+### 1. Local Data Processing
 - Device-wise data partitioning  
 - Z-score normalization  
 - Missing value handling  
 
 ---
 
-### 🔹 2. Behavioral Signature Construction
+### 2. Behavioral Signature Construction
 Each device is represented using:
 - Mean & standard deviation  
 - Attack ratio  
@@ -50,14 +50,14 @@ Each device is represented using:
 
 ---
 
-### 🔹 3. Traffic-Aware Clustering
+### 3. Traffic-Aware Clustering
 - Hierarchical clustering (K = 3)  
 - Quality-aware cluster selection  
 - Groups behaviorally similar devices  
 
 ---
 
-### 🔹 4. Hierarchical Federated Learning
+### 4. Hierarchical Federated Learning
 
 Two-tier aggregation:
 
@@ -69,14 +69,13 @@ Two-tier aggregation:
 
 ---
 
-## 🔁 Federated Learning Pipeline
+## Federated Learning Pipeline
 
 <img width="5040" height="2835" alt="Nbaiot_Workflow" src="https://github.com/user-attachments/assets/59c4a9ac-6d03-46a9-88dc-ad22a022924a" />
-<img width="505" height="174" alt="Performancecomp" src="https://github.com/user-attachments/assets/e67c780b-c083-4d55-b128-151839b83bd3" />
 
 ---
 
-## 🤖 Model Details
+## Model Details
 
 - Model: Multi-Layer Perceptron (MLP)  
 - Input: 115 features  
@@ -91,7 +90,7 @@ Two-tier aggregation:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - **N-BaIoT Dataset**
 - Real-world IoT traffic from 9 devices  
@@ -103,7 +102,7 @@ Two-tier aggregation:
 
 ---
 
-## 📈 Results
+## Results
 
 | Model Type   | F1 Score |
 |--------------|---------|
@@ -113,14 +112,14 @@ Two-tier aggregation:
 
 ---
 
-## 📉 Performance Comparison
+## Performance Comparison
 
 <img width="505" height="174" alt="Performancecomp" src="https://github.com/user-attachments/assets/4e674f25-e5c2-4994-a539-7645e4952e5a" />
 
 
 ---
 
-## 🔍 Key Insights
+## Key Insights
 
 - Local models achieve near-perfect detection  
 - Cluster models balance **accuracy + collaboration**  
@@ -129,16 +128,16 @@ Two-tier aggregation:
 
 ---
 
-## ⚖️ Key Contributions
+## Key Contributions
 
-- ✅ Traffic-aware clustering for IoT devices  
-- ✅ Hierarchical federated learning framework  
-- ✅ Two-tier aggregation strategy  
-- ✅ Robust performance under non-IID settings  
+- Traffic-aware clustering for IoT devices  
+- Hierarchical federated learning framework  
+- Two-tier aggregation strategy  
+- Robust performance under non-IID settings  
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - Weak clustering separability due to similar attack patterns  
 - Global model performance trade-off for highly distinct devices  
@@ -146,7 +145,7 @@ Two-tier aggregation:
 
 ---
 
-## 🔮 Future Work
+## Future Work
 
 - Dynamic/adaptive clustering  
 - Real-time IoT deployment  
@@ -155,7 +154,7 @@ Two-tier aggregation:
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - Python 3.10  
 - TensorFlow / Keras  
@@ -165,7 +164,7 @@ Two-tier aggregation:
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 ```bash
 git clone <your-repo-link>
